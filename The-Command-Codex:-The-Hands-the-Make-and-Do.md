@@ -1,3 +1,5 @@
+## Command Index
+
 ### 📂 File and Directory Management
 
 These commands are used for creating, viewing, moving, and managing files and directories in the virtual file system.
